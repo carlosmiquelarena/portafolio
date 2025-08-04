@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio - Ana García</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="header">
+        <nav class="header_menu">
+            <a href="index.html" class="header_menu_link">Home</a>
+            <a href="about.html" class="header_menu_link">About me</a>
+            <a href="portfolio.html" class="header_menu_link">Portfolio</a>
+            <a href="contacto.html" class="header_menu_link">Contact</a>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <section class="presentacion-portfolio">
+            <h1 class="presentacion_contenido_titulo">Designs that <strong class="titulo-destaque">stand out</strong></h1>
+            <p class="presentacion_contenido_texto">Front-end Developer focused on React, HTML, and CSS. Below are some of my latest creations.</p>
+        </section>
+
+        <section class="galeria">
+            <section class="portfolio">
+                <h2 class="portfolio_titulo">My Portfolio</h2>
+                <div class="portfolio_galeria">
+                    <div class="portfolio_item">
+                        <img src="1.png" alt="Project 1">
+                        <div class="portfolio_item_info">
+                            <h3 class="portfolio_item_titulo">Project 1</h3>
+                            <p class="portfolio_item_descripcion">Short description of project 1.</p>
+                        </div>
+                    </div>
+                    <div class="portfolio_item">
+                        <img src="1.png" alt="Project 2">
+                        <div class="portfolio_item_info">
+                            <h3 class="portfolio_item_titulo">Project 2</h3>
+                            <p class="portfolio_item_descripcion">Short description of project 2.</p>
+                        </div>
+                    </div>
+                    <div class="portfolio_item">
+                        <img src="1.png" alt="Project 3">
+                        <div class="portfolio_item_info">
+                            <h3 class="portfolio_item_titulo">Project 3</h3>
+                            <p class="portfolio_item_descripcion">Short description of project 3.</p>
+                        </div>
+                    </div>
+                    <div class="portfolio_item">
+                        <img src="1.png" alt="Project 4">
+                        <div class="portfolio_item_info">
+                            <h3 class="portfolio_item_titulo">Project 4</h3>
+                            <p class="portfolio_item_descripcion">Short description of project 4.</p>
+
+                            <div id="portfolioModal" class="modal">
+                                <span class="modal_close">&times;</span>
+                                <img class="modal_img" src="" alt="">
+                                <div class="modal_caption">
+                                    <h3 id="modalTitle"></h3>
+                                    <p id="modalDesc"></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Carlos - Upwork Freelancer</p>
+    </footer>
+    <script src="portfolio.js"></script>
+</body>
+
+</html>
