@@ -2,10 +2,26 @@
 <html lang="es">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portafolio</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portafolio</title>
+
+  <!-- ✅ Fonts optimizadas con preload y font-display: swap -->
+  <link
+    rel="preload"
+    href="https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+    as="style"
+    onload="this.onload=null;this.rel='stylesheet'"
+  />
+  <noscript>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </noscript>
+
+  <!-- ✅ CSS general -->
+  <link rel="stylesheet" href="style.min.css" />
 </head>
 
 <body>
@@ -25,18 +41,18 @@
             </p>
             <div class="presentacion_enlaces">
                 <h2 class="presentacion_enlaces_subtitulo">My socials:</h2>
-                <a class="presentacion_enlaces_link" href="https://www.instagram.com/"><img src="./assets/instagram.png">Instagram</a>
-                <a class="presentacion_enlaces_link" href="https://linkedin.com/"><img src="./assets/linkedin.png">LinkedIn</a>
+                <a class="presentacion_enlaces_link" href="https://www.instagram.com/"><img src="./assets/instagram.webp">Instagram</a>
+                <a class="presentacion_enlaces_link" href="https://linkedin.com/"><img src="./assets/linkedin.webp">LinkedIn</a>
             </div>
         </section>
-        <img class="presentacion_imagen" src="/assets/Diseño sin título.png" alt="">
+        <img class="presentacion_imagen" src="/assets/Diseño-sin-título.webp" alt="">
     </main>
     <footer class="footer">
         <p>Carlos - Upwork Freelancer</p>
 
     </footer>
-   <script src="formulario.js"></script>
-<script src="menu.js"></script>
+   <script src="formulario.js" defer></script>
+<script src="menu.js" defer></script>
 
 </body>
 
